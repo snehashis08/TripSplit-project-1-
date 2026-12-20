@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+
+<html lang="en"> 
+    <head>     
+        <meta charset="UTF-8">     
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">     
+        <title>TripSplit - Expense Manager\</title>     
+        <link rel="stylesheet" href="style.css"> 
+    </head>
+
+<body>
+
+
+<header>
+    <h2>TripSplit</h2>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">My Trips</a>
+    </nav>
+</header>
+
+<main>
+    <section class="welcome">
+        <div>
+            <p class="text">TRAVEL EXPENSE MANAGER</p>
+            <h1>Your trips,<br>your expenses.</h1>
+            <p>Keep track of shared expenses and make every trip easier.</p>
+
+            <button id="createTripBtn">+ Create a Trip</button>
+        </div>
+        <section class="create-trip" id="createTripForm">
+
+    <h2>Create a New Trip</h2>
+
+    <form id="tripForm">
+
+        <label>Trip Name</label>
+        <input type="text" id="tripName" placeholder="e.g. Arunachal Trip" required>
+
+        <label>Your Name</label>
+        <input type="text" id="yourName" placeholder="Enter your name" required>
+
+        <label>Friends</label>
+
+        <div id="friendsList">
+            <input type="text" class="friend" placeholder="Friend's name" required>
+        </div>
+
+        <button type="button" id="addFriendBtn">+ Add Friend</button>
+
+        <br><br>
+
+        <button type="submit">Create Trip</button>
+
+    </form>
+
+</section>
+    </section>
+
+    <section class="trips">
+        <h2>Recent Trips</h2>
+
+        <div id="tripList">
+            <p>No trips created yet.</p>
+        </div>
+    </section>
+
+
+
+
+
+<!-- -->
+
+
+
+
+
+
+
+    <section class="dashboard" id="tripDashboard">
+
+    <button id="backBtn">← Back to Trips</button>
+
+    <h1 id="tripTitle"></h1>
+
+    <p>Trip Members</p>
+    <div id="memberList"></div>
+
+    <div class="expense-summary">
+    <p>Total Trip Expenses</p>
+    <h2 id="totalExpense">₹0</h2>
+</div>
+
+<div class="expense-history">
+    <h2>Expenses</h2>
+    <div id="expenseList">
+        <p>No expenses added yet.</p>
+    </div>
+</div>
+<div class="balance-section">
+
+    <h2>Individual Balances</h2>
+
+    <div id="balanceList">
+        <p>No balances available yet.</p>
+    </div>
+
+</div>
+<div class="settlement-section">
+
+    <h2>Settle Up</h2>
+
+    <div id="settlementList">
+        <p>No settlements yet.</p>
+    </div>
+    
+
+</div>
+
+    <button id="addExpenseBtn">+ Add Expense</button>
+    <div class="expense-form" id="expenseForm">
+
+    <h2>Add New Expense</h2>
+
+    <label>Expense Name</label>
+    <input type="text" id="expenseName" placeholder="e.g. Cab, Food, Hotel">
+
+    <label>Amount (₹)</label>
+    <input type="number" id="expenseAmount" placeholder="Enter amount">
+
+    <label>Paid By</label>
+    <select id="paidBy">
+        <option value="">Select person</option>
+    </select>
+    <label>Shared Between</label>
+
+<div id="sharedPeople"></div>
+
+    <button id="saveExpenseBtn">Save Expense</button>
+
+</div>
+
+</section>
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
